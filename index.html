@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мотор — автосервис в Астане</title>
+  <meta name="description" content="Диагностика, обслуживание и ремонт легковых автомобилей в Астане. Услуги и цены автосервиса «Мотор». Запись через WhatsApp.">
+  <meta name="theme-color" content="#0c0c0c">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/oswald-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/motor.webp" as="image" media="(min-width:761px)">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M8.8 3.7 10 7.5a2 2 0 0 1-.47 2l-1.39 1.39a15 15 0 0 0 5 5l1.38-1.4a2 2 0 0 1 2-.46l3.78 1.2A2 2 0 0 1 21.7 17l.1 2.75a2 2 0 0 1-2.13 2A19.2 19.2 0 0 1 2.25 4.33a2 2 0 0 1 2-2.13L7 2.3a2 2 0 0 1 1.8 1.4Z"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path stroke-width="1.9" d="M21.8 11.8a9.85 9.85 0 0 1-14.58 8.63l-5.12 1.34 1.39-4.97A9.85 9.85 0 1 1 21.8 11.8Z"/><path fill="currentColor" stroke="none" d="M8.8 6.7c.4 0 .59.08.77.53l1.02 2.46c.15.35-.02.6-.27.94l-.73.88c-.15.19-.08.4.06.61.95 1.53 2.04 2.43 3.62 3.12.26.12.47.06.64-.14l1.13-1.39c.2-.23.37-.28.73-.15l2.29 1.1c.35.17.42.29.37.65-.14 1.08-.53 1.75-1.71 2.24-1.07.46-2.15.23-3.63-.33-2.15-.83-4.02-2.48-5.61-4.76-1.18-1.71-1.68-3.39-.33-5.1.36-.44.72-.66 1.1-.66Z"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.2-8 12-8 12s-8-6.8-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 1 3.14 6.94L23 9l-5.75 5.32L18.8 22 12 18.1 5.2 22l1.55-7.68L1 9l7.86-1.06Z"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Мотор, главная"><img src="assets/mark.svg" width="54" height="34" alt=""><span>МОТОР</span></a>
+      <nav id="nav" aria-label="Разделы">
+        <a href="#services">Услуги и цены</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+      </nav>
+      <a class="tel" aria-label="Позвонить в Мотор" data-phone><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span></span></a>
+      <button id="menu" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <picture><source media="(max-width:760px)" srcset="assets/motor-mobile.webp"><img class="hero-image" src="assets/motor.webp" alt="" width="1942" height="809" fetchpriority="high"></picture>
+      <div class="wrap hero-content">
+        <h1 id="title">Автосервис<br><span>в Астане</span></h1>
+        <p>Диагностика, ремонт и обслуживание<br>легковых автомобилей</p>
+        <a class="booking" data-book target="_blank" rel="noopener" aria-label="Записаться через WhatsApp"><svg class="icon" aria-hidden="true"><use href="#wa"/></svg>Записаться</a>
+      </div>
+    </section>
+    <section id="services" class="block" aria-labelledby="prices-title">
+      <div class="wrap">
+        <div class="section-top">
+          <h2 id="prices-title">Услуги и цены</h2>
+          <button id="more" aria-expanded="false" aria-controls="cards"><span>Все услуги</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+        </div>
+        <div id="cards" class="cards"></div>
+        <p class="note"><span data-demo="prices">Услуги и цены приведены для примера. </span>Стоимость работ зависит от марки и модели автомобиля. Запчасти оплачиваются отдельно.</p>
+      </div>
+    </section>
+    <section id="reviews" class="block" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <div class="section-top">
+          <h2 id="reviews-title">Отзывы клиентов</h2>
+          <span class="note" data-demo="reviews">Примеры отзывов</span>
+        </div>
+        <div class="quotes"></div>
+      </div>
+    </section>
+    <section id="contacts" class="block" aria-labelledby="contacts-title">
+      <div class="wrap">
+        <div class="section-top"><h2 id="contacts-title">Контакты</h2></div>
+        <div class="info">
+          <div><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><div><h3>Адрес</h3><span id="address"></span></div></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#clock"/></svg><div><h3>Часы работы</h3><span id="hours"></span></div></div>
+          <div><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><div><h3>Телефон</h3><a data-phone><span></span></a></div></div>
+          <a class="booking" data-book target="_blank" rel="noopener" aria-label="Записаться через WhatsApp"><svg class="icon" aria-hidden="true"><use href="#wa"/></svg>Записаться</a>
+        </div>
+        <p class="note" data-demo="location">Адрес и график указаны для примера. Перед поездкой уточните их в WhatsApp.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#top" aria-label="Мотор, в начало"><img src="assets/mark.svg" width="54" height="34" alt=""><span>МОТОР</span></a><span>© Автосервис «Мотор», Астана</span></div></footer>
+  <dialog aria-labelledby="service-title">
+    <button class="close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+    <img class="detail-image" alt="">
+    <div class="detail-body">
+      <h2 id="service-title"></h2><strong class="price"></strong>
+      <p class="description"></p>
+      <p class="note" data-demo="prices">Пример цены. Уточните стоимость в WhatsApp.</p>
+      <a class="booking" target="_blank" rel="noopener" aria-label="Записаться на услугу через WhatsApp"><svg class="icon" aria-hidden="true"><use href="#wa"/></svg>Записаться</a>
+    </div>
+  </dialog>
+</body>
+</html>
